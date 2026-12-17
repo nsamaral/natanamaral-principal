@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Natan Amaral | FNA Instituto Terapêutico</title>
+<meta name="description" content="Atendimento com Natan Amaral. Terapia e mentoria para casais. Agende pelo WhatsApp.">
+<meta name="theme-color" content="#F4F1EA">
+<meta property="og:title" content="Atendimento com Natan Amaral">
+<meta property="og:description" content="FNA Instituto Terapêutico. Agende seu atendimento pelo WhatsApp.">
+<meta property="og:image" content="foto.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --noite:#1F2A44; --profundo:#2E3F66; --creme:#F4F1EA; --dourado:#C6A96B;
+  --texto:#162033; --borda:#D6E0F0; --cinza:#8A8F98;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:'Poppins',system-ui,sans-serif;background:var(--creme);color:var(--texto);min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;align-items:center}
+a{color:inherit;text-decoration:none}
+
+.wrap{width:100%;max-width:980px;padding:0 20px}
+
+/* topo */
+header.wrap{text-align:center;padding:28px 20px 0}
+.marca{font-weight:800;font-size:clamp(64px,13vw,104px);line-height:.9;letter-spacing:-.03em;color:var(--noite)}
+.marca small{display:block;font-weight:600;font-size:clamp(13px,2.6vw,17px);letter-spacing:.32em;text-transform:uppercase;color:var(--profundo);margin-top:12px;padding-left:.32em}
+.fio{width:56px;height:3px;background:var(--dourado);border-radius:3px;margin:20px auto 0}
+
+.icones{display:flex;justify-content:center;gap:14px;margin:22px 0 0}
+.icones a{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--borda);background:#fff;color:var(--noite);transition:transform .2s,background .2s,color .2s,border-color .2s}
+.icones a:hover,.icones a:focus-visible{background:var(--noite);color:var(--creme);border-color:var(--noite);transform:translateY(-2px)}
+.icones svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+
+/* card */
+main.wrap{flex:1;padding:56px 20px 60px}
+.card{position:relative;display:grid;grid-template-columns:1.05fr 1fr;align-items:stretch;min-height:485px;max-width:880px;margin:0 auto;border-radius:28px;overflow:hidden;background:var(--noite);box-shadow:0 30px 60px -28px rgba(22,32,51,.55),0 8px 20px -10px rgba(22,32,51,.35)}
+.foto{position:relative;overflow:hidden}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%;filter:saturate(.8) contrast(1.03)}
+.foto::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(31,42,68,.35),rgba(31,42,68,0) 40%);mix-blend-mode:multiply;z-index:1}
+.foto::after{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(90deg,rgba(31,42,68,0) 55%,var(--noite) 100%)}
+.texto{position:relative;z-index:3;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:10px;padding:40px 26px;color:var(--creme)}
+.sobre{font-size:13px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--dourado)}
+.texto h1{font-weight:700;line-height:1}
+.texto h1 em{display:block;font-style:normal;font-weight:600;font-size:clamp(13px,1.9vw,18px);letter-spacing:.22em;text-transform:uppercase;white-space:nowrap;color:var(--borda);margin-bottom:10px}
+.texto h1 span{display:block;font-weight:800;font-size:clamp(50px,7.4vw,80px);line-height:.95;letter-spacing:-.03em;text-transform:uppercase}
+.texto h1 span b{display:block;font-weight:700;font-size:.52em;line-height:1;letter-spacing:.04em;margin-top:2px}
+.sub{font-size:15px;line-height:1.55;color:var(--borda);max-width:34ch;margin-bottom:12px}
+.botao{display:inline-flex;align-items:center;justify-content:center;gap:10px;align-self:center;background:var(--dourado);color:var(--texto);font-weight:600;font-size:17px;padding:17px 30px;border-radius:14px;box-shadow:0 5px 0 #9c8247,0 14px 24px -10px rgba(0,0,0,.5);transition:transform .15s,box-shadow .15s,filter .15s;-webkit-tap-highlight-color:transparent}
+.botao svg{width:20px;height:20px;fill:currentColor}
+.botao:hover{filter:brightness(1.06);transform:translateY(-2px);box-shadow:0 7px 0 #9c8247,0 18px 28px -10px rgba(0,0,0,.5)}
+.botao:active{transform:translateY(3px);box-shadow:0 2px 0 #9c8247}
+.botao:focus-visible,.icones a:focus-visible{outline:3px solid var(--borda);outline-offset:3px}
+
+/* espaço para botões futuros */
+.lista{display:flex;flex-direction:column;gap:12px;margin-top:26px}
+
+/* rodapé */
+footer{width:100%;border-top:1px solid var(--borda);text-align:center;padding:30px 20px 36px;font-size:14px;color:var(--texto)}
+footer .nome{font-weight:800;font-size:clamp(56px,11vw,84px);line-height:.95;letter-spacing:-.03em;color:var(--noite)}
+footer .nome small{display:block;font-weight:600;font-size:clamp(11px,2.3vw,14px);letter-spacing:.3em;margin-top:10px;text-transform:uppercase;color:var(--profundo);margin-top:2px}
+footer p{margin-top:8px}
+footer .mini{font-size:12px;color:var(--cinza);margin-top:14px}
+footer a:hover{text-decoration:underline}
+
+@media (max-width:720px){
+  header.wrap{padding-top:24px}
+  main.wrap{padding:36px 20px 44px}
+  .card{grid-template-columns:1fr;min-height:0;border-radius:24px}
+  .foto{height:340px}
+  .foto img{object-position:50% 18%}
+  .foto::after{background:linear-gradient(180deg,rgba(31,42,68,0) 55%,var(--noite) 100%)}
+  .texto{padding:0 24px 30px;margin-top:-34px;text-align:center;align-items:center}
+  .texto h1 em{font-size:13px}
+  .texto h1 span{font-size:clamp(50px,15vw,66px)}
+  .sub{max-width:30ch}
+  .botao{align-self:stretch;font-size:18px;padding:18px 20px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <div class="marca">FNA<small>Instituto terapêutico</small></div>
+  <div class="fio"></div>
+  <nav class="icones" aria-label="Contatos">
+    <a href="https://instagram.com/natanamaral.ofc" target="_blank" rel="noopener" aria-label="Instagram">
+      <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg>
+    </a>
+    <a href="https://wa.me/5547988209391?text=Ol%C3%A1%2C%20Natan%21%20Vim%20pelo%20seu%20perfil%20e%20quero%20saber%20da%20sess%C3%A3o%20de%20terapia." target="_blank" rel="noopener" aria-label="WhatsApp">
+      <svg viewBox="0 0 24 24"><path d="M3.5 20.5l1.3-4.4A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.6c.3 2.9 2.7 5.5 5.9 6.2l1.2-1.3-2-1-.9.7c-.9-.4-1.8-1.3-2.2-2.2l.7-.9-1-2z"/></svg>
+    </a>
+    <a href="mailto:contato@natanamaral.com.br" aria-label="E-mail">
+      <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6.2L20.5 7"/></svg>
+    </a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="card">
+    <div class="foto"><img src="foto.jpg" alt="Natan Amaral e Fabiana Amaral, sorrindo" width="900" height="900"></div>
+    <div class="texto">
+      <h1><em>Atendimento com</em><span>Natan<b>Amaral</b></span></h1>
+      <div class="lista">
+        <a class="botao" href="https://wa.me/5547988209391?text=Ol%C3%A1%2C%20Natan%21%20Vim%20pelo%20seu%20perfil%20e%20quero%20saber%20da%20sess%C3%A3o%20de%20terapia." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.8.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4z"/></svg>
+          Agendar atendimento
+        </a>
+        <!-- Botões futuros: copie o bloco acima e troque o texto e o link -->
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="nome">FNA<small>Instituto terapêutico</small></div>
+  <p><a href="mailto:contato@natanamaral.com.br">contato@natanamaral.com.br</a></p>
+  <p>Telefone: <a href="tel:+5547988209391">(47) 98820-9391</a></p>
+  <p class="mini">FNA Instituto Terapêutico © 2026 Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
