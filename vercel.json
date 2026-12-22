@@ -1,4 +1,74 @@
 {
-  "cleanUrls": true,
-  "trailingSlash": true
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/cursos/index.html",
+      "destination": "/cursos/",
+      "permanent": true
+    },
+    {
+      "source": "/sos-72-horas/index.html",
+      "destination": "/sos-72-horas/",
+      "permanent": true
+    },
+    {
+      "source": "/cursos",
+      "destination": "/cursos/",
+      "permanent": true
+    },
+    {
+      "source": "/sos-72-horas",
+      "destination": "/sos-72-horas/",
+      "permanent": true
+    },
+    {
+      "source": "/mentoria",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/mentoria/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/aplicacao",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/aplicacao/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/probono",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/probono/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/links",
+      "destination": "/links/",
+      "permanent": true
+    }
+  ]
 }
