@@ -69,6 +69,26 @@
       "source": "/links",
       "destination": "/links/",
       "permanent": true
+    },
+    {
+      "source": "/mentoria/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/aplicacao/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/probono/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/",
+      "destination": "/",
+      "permanent": true
     }
   ]
 }
